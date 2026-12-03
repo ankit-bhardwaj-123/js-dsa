@@ -1,0 +1,59 @@
+BINARY TREE & BST MASTER LIST (18 PROBLEMS)
+===========================================
+
+BASE CASE RULE (if not root:)
+- Returns Node                -> return None
+- Returns Depth / Count / Sum -> return 0
+- Returns Bool (Valid / Empty)-> return True
+- Returns Bool (Not Found)    -> return False
+
+1. TOP-DOWN DFS (Preorder: Work -> Recurse)
+-------------------------------------------
+[ ] LC 226  - Invert Binary Tree (Easy)
+              Pattern: Modify structure (swap left & right pointers)
+[ ] LC 112  - Path Sum (Easy)
+              Pattern: Pass running sum down to leaves
+[ ] LC 1448 - Count Good Nodes in Binary Tree (Medium)
+              Pattern: Pass max_so_far down
+[ ] LC 105  - Construct Binary Tree from Preorder and Inorder Traversal (Medium)
+              Pattern: Preorder picks root, Inorder splits left/right
+[ ] LC 297  - Serialize and Deserialize Binary Tree (Hard - Optional)
+              Pattern: Encode nulls as 'N' and rebuild in preorder
+
+2. BOTTOM-UP DFS (Postorder: Recurse -> Work)
+---------------------------------------------
+[ ] LC 104  - Maximum Depth of Binary Tree (Easy)
+              Pattern: Pure aggregation -> return 1 + max(l, r)
+[ ] LC 543  - Diameter of Binary Tree (Easy)
+              Pattern: Aggregation + outer tracker -> max(l + r)
+[ ] LC 110  - Balanced Binary Tree (Easy)
+              Pattern: Aggregation + outer tracker -> abs(l - r) > 1
+[ ] LC 124  - Binary Tree Maximum Path Sum (Hard - Optional)
+              Pattern: Aggregation + outer tracker -> clamp negatives with max(0, l)
+[ ] LC 236  - Lowest Common Ancestor of a Binary Tree (Medium)
+              Pattern: Bubble node up -> return root if both sides non-null
+
+3. DUAL-TREE DFS (Two Roots)
+----------------------------
+[ ] LC 100  - Same Tree (Easy)
+              Pattern: Match both subtrees with AND
+[ ] LC 101  - Symmetric Tree (Easy)
+              Pattern: Mirror match (left.left with right.right) with AND
+[ ] LC 572  - Subtree of Another Tree (Easy)
+              Pattern: Search with OR + match with AND
+
+4. BST PATTERNS (Inorder Sorted & O(h) Pruning)
+-----------------------------------------------
+[ ] LC 230  - Kth Smallest Element in a BST (Medium)
+              Pattern: Inorder DFS gives sorted order
+[ ] LC 98   - Validate Binary Search Tree (Medium)
+              Pattern: Pass (low, high) bounds down OR check increasing inorder
+[ ] LC 235  - Lowest Common Ancestor of a Binary Search Tree (Medium)
+              Pattern: BST pruning O(h) -> go left if both < root, right if both > root
+
+5. LEVEL-ORDER BFS (Queue)
+--------------------------
+[ ] LC 102  - Binary Tree Level Order Traversal (Medium)
+              Pattern: Loop len(q) to process one level at a time
+[ ] LC 199  - Binary Tree Right Side View (Medium)
+              Pattern: Level-order BFS, record last node of each level

@@ -1,0 +1,108 @@
+# DSA Sprint Playbook (JS/TS)
+
+## 1. Before Solving (5–10 Mins — Hands Off Keyboard)
+- **Check Constraints First:**
+  - `N <= 20` -> Backtracking / Recursion `O(2^n)`
+  - `N <= 10^3` -> Nested Loops `O(n^2)`
+  - `N <= 10^5` -> Linear, Sorting, Binary Search, Heap `O(n)` or `O(n log n)`
+- **Spot the Pattern Trigger:** Identify the exact pattern from the prompt wording (e.g., level-by-level -> BFS, contiguous subarray -> Sliding Window, Kth largest -> Heap).
+- **List 2–3 Edge Cases Upfront:** Empty input (`null`, `[]`), single element/node, duplicates, negative numbers.
+- **Dry-Run & Speak:** Trace a 3–4 element example on paper. State your approach + Time/Space complexity out loud before typing.
+- **Set a 25-Minute Timer:** If completely stuck at 25 mins, stop and check the pattern hint. Do not burn 2 hours on one problem.
+
+---
+
+## 2. After Solving (10–15 Mins — Retention Phase)
+- **Audit Complexity:** Verify your Time/Space complexity matches the optimal pattern.
+- **Close & Recode Rule (If you used a hint/solution):** Close the tab, take a 5-min break, and code it from scratch from memory.
+- **Update Master Mind Map (2 mins):** Add only `Problem Name -> 1-line twist` under the right pattern branch.
+- **Tag Status:**
+  - **Green:** Solved cleanly in < 25 mins -> Skip Day 1 & Day 7; review at Day 3 & Day 15.
+  - **Yellow:** Needed a small hint or had a bug -> Re-solve cold at Day 3.
+  - **Red:** Couldn't solve / looked up solution -> Re-solve cold tomorrow (Day 1).
+- **60-Second Out-Loud Recap:** Explain the core logic, edge cases, and complexity in plain English without looking at the code.
+
+---
+
+## 3. Spaced Repetition Schedule
+- **Day 1 (2 mins — Mental Check):** Read title only. Say pattern, base case, and 1-line twist out loud. *(Full recode only if Red.)*
+- **Day 3 (15–20 mins — Full Cold Recode):** Code from scratch in JS during evening mock with zero hints.
+- **Day 7 (3–5 mins — Verbal Dry-Run):** No coding. Walk through algorithm, edge cases, and complexity out loud.
+- **Day 15 (20 mins — Mixed Timed Mock):** Solve inside a random mixed-topic mock to test pattern recognition.
+- **Day 21 (30 secs — Mind-Map Audit):** Scan mind map. Instant recall = **Mastered**. Blank out = reset to **Day 1**.
+
+**Promotion Rule:**
+- Pass cleanly -> Move to next interval (`1 -> 3 -> 7 -> 15 -> 21`).
+- Fail or need a hint -> Reset to **Day 1** (or **Day 3**).
+
+
+
+
+
+
+
+
+# 45-Day SDE-1 Sprint — Pocket Notes
+
+## Core Focus (Keep Window Small)
+- **DSA:** 120 core problems (NeetCode 150 minus Advanced Graphs, Bit Manipulation, exotic Hards). Code in **plain JS** for speed.
+- **Post-Sprint Stack (JS/TS Full-Stack AI):** TypeScript, React, Next.js, Tailwind + Shadcn, TanStack Query + Zustand, Zod, PostgreSQL (`pgvector`) + Drizzle, Redis + BullMQ, Vercel AI SDK, Docker + GitHub Actions + basic AWS (S3, EC2).
+- **Skip for Now:** Mobile dev, Python/FastAPI, Kubernetes, heavy LangChain wrappers.
+
+---
+
+## Daily Routine (Mon–Sat)
+
+### Morning (3–3.5 hrs — Learn)
+1. Solve **3 new problems** from the current topic.
+2. Follow the **Before / After** rules below for each problem.
+
+### Evening (2–2.5 hrs — Retain & Test)
+1. **Revise morning's 3 problems** — explain out loud, write only a **1-line twist** on your mind map.
+2. **Re-solve 1–2 older Red/Yellow problems** (from Day 1, 3, or 7 queue).
+3. **Solve 1 unseen problem** from the same pattern as the morning.
+
+---
+
+## How to Solve Every Problem
+
+### Before Coding (5–10 mins, hands off keyboard)
+1. **Check constraints** (`N <= 20` Backtracking, `N <= 10^3` `O(n^2)`, `N <= 10^5` `O(n)` / `O(n log n)`).
+2. **Spot the trigger** (e.g., level-by-level -> BFS, contiguous subarray -> Sliding Window).
+3. **List 2–3 edge cases** (`null`, `[]`, single node, duplicates).
+4. **Dry-run** a small example on paper + speak approach & complexity out loud.
+5. **25-min timer:** Stuck at 25 mins? Check pattern hint—don't burn 2 hours.
+
+### After Coding (10 mins)
+1. **Audit complexity** — verify it's optimal.
+2. **Close & Recode** — if you used a hint/solution, close it and recode from memory after 5 mins.
+3. **1-line note** — add `Problem -> 1-line twist` to your mind map.
+4. **60-sec out-loud recap** — explain approach + edge cases without looking at code.
+5. **Tag it:**
+   - **Green** (clean < 25m): Review Day 3 & Day 15.
+   - **Yellow** (hint/bug): Cold recode Day 3.
+   - **Red** (stuck/looked up): Cold recode tomorrow (Day 1).
+
+---
+
+## Spaced Repetition Intervals
+- **Day 1:** 2-min mental check *(recode only if Red)*.
+- **Day 3:** Full cold recode in JS.
+- **Day 7:** 3-min verbal dry-run (no coding).
+- **Day 15:** Mixed timed mock.
+- **Day 21:** Mind-map scan (instant recall = Mastered; blank = reset to Day 1).
+
+---
+
+## Sunday Routine (~2.5 hrs)
+1. **120-Min Blind Mock:** 3 unseen mixed-topic problems (**hard 40-min cutoff** per problem). Speak out loud, zero hints.
+2. **20-Min Autopsy:** Tag missed problems as **Red** and note *why* (Pattern, Logic, or Edge Case).
+3. **10-Min Weekly Log:**
+   `Week X | Solved: _ | Revised: _ | Mock: _/3 | Avg Pattern Time: _m | Biggest Leak: ___`
+
+---
+
+## JS DSA Gotchas
+- **BFS Queue:** Use `let head = 0; const node = queue[head++];` (never `queue.shift()`).
+- **Sort Numbers:** Always `.sort((a, b) => a - b)`.
+- **Heaps:** Use LeetCode's built-in `MinPriorityQueue` / `MaxPriorityQueue`.

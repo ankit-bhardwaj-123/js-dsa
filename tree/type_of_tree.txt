@@ -1,0 +1,27 @@
+# BINARY TREE
+# A hierarchical data structure where every node has at most 2 children, referred to as the left child and right child.
+# There are no rules about how values are ordered.
+
+# Binary Search Tree (BST)
+# left subtree element < root > right subteee element
+# Searching, inserting, or deleting takes $O(\log n)$ time on average 
+
+# Strict (Full) Binary Tree
+# A binary tree where every node has either 0 or 2 children—never one.
+
+# Complete Binary Tree
+# A binary tree where first filled left side then right side and after one level completeion move to next level
+
+# Skewed Binary Tree
+# A degenerate binary tree where every parent has only 1 child, stretching the tree into a straight line.
+# Left-skewed: Every node only has a left child.
+# Right-skewed: Every node only has a right child.
+
+# EXTENDED BINARY TREE
+# every leaf must have dummy node
+
+
+# Preorder	Root → Left → Right
+# Inorder	Left → Root → Right
+# Postorder	Left → Right → Root
+
